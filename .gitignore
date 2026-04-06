@@ -1,0 +1,10 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Rapor Klasörü (Sadece kodları paylaşıyoruz, üretilen verileri değil)
+Reports/
+*.csv
+
+# Çevresel değişkenler
+.env
